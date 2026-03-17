@@ -1,0 +1,131 @@
+tests:
+- id: test1
+  filename: test1.txt
+  description: Random | N=9, Q=2, coords ~[-80..80]
+  expected_output: '-1
+
+    7060.0'
+- id: test2
+  filename: test2.txt
+  description: Random | N=17, Q=1, coords ~[-80..80]
+  expected_output: '6216.0'
+- id: test3
+  filename: test3.txt
+  description: Random | N=6, Q=8, coords ~[-80..80]
+  expected_output: '-1
+
+    1000.0
+
+    -1
+
+    -1
+
+    1160.0
+
+    962.0
+
+    904.0
+
+    -1'
+- id: test4
+  filename: test4.txt
+  description: Random | N=9, Q=2, coords ~[-80..80]
+  expected_output: '-1
+
+    7060.0'
+- id: test5
+  filename: test5.txt
+  description: Random | N=17, Q=1, coords ~[-80..80]
+  expected_output: '6216.0'
+- id: test6
+  filename: test6.txt
+  description: Random | N=6, Q=8, coords ~[-80..80]
+  expected_output: '-1
+
+    1000.0
+
+    -1
+
+    -1
+
+    1160.0
+
+    962.0
+
+    904.0
+
+    -1'
+- id: test7
+  filename: test7.txt
+  description: Random | N=9, Q=2, coords ~[-80..80]
+  expected_output: '-1
+
+    7060.0'
+- id: test8
+  filename: test8.txt
+  description: Random | N=17, Q=1, coords ~[-80..80]
+  expected_output: '6216.0'
+- id: test9
+  filename: test9.txt
+  description: Random | N=6, Q=8, coords ~[-80..80]
+  expected_output: '-1
+
+    1000.0
+
+    -1
+
+    -1
+
+    1160.0
+
+    962.0
+
+    904.0
+
+    -1'
+- id: test10
+  filename: test10.txt
+  description: Random | N=9, Q=2, coords ~[-80..80]
+  expected_output: '-1
+
+    7060.0'
+- id: example1
+  filename: example1.txt
+  description: Sample test 1
+  expected_output: '8.0
+
+    10.0
+    
+    4.0'
+- id: example2
+  filename: example2.txt
+  description: Sample test 2
+  expected_output: '56.0
+
+    7.0
+  
+    7.0
+  
+    -1
+  
+    -1
+  
+    24.0
+  
+    -1
+  
+    -1
+  
+    -1
+  
+    56.0
+  
+    80.0
+  
+    40.0
+  
+    7.0
+  
+    38.0
+  
+    10.0'

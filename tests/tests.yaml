@@ -1,0 +1,201 @@
+tests:
+- id: test1
+  filename: test1.txt
+  description: Random | N=13, Q=2, coords ~[-80..80]
+  expected_output: '6654
+
+    4782'
+- id: test2
+  filename: test2.txt
+  description: Random | N=15, Q=3, coords ~[-80..80]
+  expected_output: '3871
+
+    3675
+
+    -1'
+- id: test3
+  filename: test3.txt
+  description: Random | N=4, Q=1, coords ~[-80..80]
+  expected_output: '4977'
+- id: test4
+  filename: test4.txt
+  description: Random | N=14, Q=2, coords ~[-80..80]
+  expected_output: '3524
+
+    4450'
+- id: test5
+  filename: test5.txt
+  description: Random | N=6, Q=2, coords ~[-80..80]
+  expected_output: '-1
+
+    15117'
+- id: test6
+  filename: test6.txt
+  description: Random | N=12, Q=5, coords ~[-80..80]
+  expected_output: '1979
+
+    -1
+
+    -1
+
+    12800
+
+    24020'
+- id: test7
+  filename: test7.txt
+  description: Random | N=12, Q=1, coords ~[-80..80]
+  expected_output: '10227'
+- id: test8
+  filename: test8.txt
+  description: Random | N=15, Q=1, coords ~[-80..80]
+  expected_output: '8338'
+- id: test9
+  filename: test9.txt
+  description: Random | N=13, Q=2, coords ~[-80..80]
+  expected_output: '5787
+
+    -1'
+- id: test10
+  filename: test10.txt
+  description: Random | N=27, Q=1, coords ~[-80..80]
+  expected_output: '3870'
+- id: test11
+  filename: test11.txt
+  description: Random | N=13, Q=2, coords ~[-80..80]
+  expected_output: '-1
+
+    12730'
+- id: test12
+  filename: test12.txt
+  description: Random | N=25, Q=2, coords ~[-80..80]
+  expected_output: '5048
+
+    -1'
+- id: test13
+  filename: test13.txt
+  description: Random | N=15, Q=1, coords ~[-80..80]
+  expected_output: '15834'
+- id: test14
+  filename: test14.txt
+  description: Random | N=9, Q=3, coords ~[-80..80]
+  expected_output: '5820
+
+    16876
+
+    -1'
+- id: test15
+  filename: test15.txt
+  description: Random | N=16, Q=6, coords ~[-80..80]
+  expected_output: '2710
+
+    -1
+
+    -1
+
+    6556
+
+    -1
+
+    2864'
+- id: test16
+  filename: test16.txt
+  description: Random | N=12, Q=2, coords ~[-80..80]
+  expected_output: '15103
+
+    4815'
+- id: test17
+  filename: test17.txt
+  description: Random | N=9, Q=2, coords ~[-80..80]
+  expected_output: '-1
+
+    15642'
+- id: test18
+  filename: test18.txt
+  description: Random | N=4, Q=5, coords ~[-80..80]
+  expected_output: '6764
+
+    3944
+
+    8654
+
+    -1
+
+    5306'
+- id: test19
+  filename: test19.txt
+  description: Random | N=13, Q=2, coords ~[-80..80]
+  expected_output: '9894
+
+    -1'
+- id: test20
+  filename: test20.txt
+  description: Random | N=11, Q=4, coords ~[-80..80]
+  expected_output: '5132
+
+    8562
+
+    -1
+
+    -1'
+- id: test21
+  filename: test21.txt
+  description: Random | N=5, Q=1, coords ~[-80..80]
+  expected_output: '12624'
+- id: test22
+  filename: test22.txt
+  description: Random | N=5, Q=1, coords ~[-80..80]
+  expected_output: '8527'
+- id: test23
+  filename: test23.txt
+  description: Random | N=4, Q=1, coords ~[-80..80]
+  expected_output: '3907'
+- id: test24
+  filename: test24.txt
+  description: Random | N=11, Q=7, coords ~[-80..80]
+  expected_output: '-1
+
+    7284
+
+    16392
+
+    2574
+
+    -1
+
+    -1
+
+    -1'
+- id: test25
+  filename: test25.txt
+  description: Random | N=5, Q=2, coords ~[-80..80]
+  expected_output: '5710
+
+    4470'
+- id: test26
+  filename: test26.txt
+  description: Random | N=26, Q=2, coords ~[-80..80]
+  expected_output: '3362
+
+    -1'
+- id: test27
+  filename: test27.txt
+  description: Random | N=16, Q=2, coords ~[-80..80]
+  expected_output: '-1
+
+    19452'
+- id: test28
+  filename: test28.txt
+  description: Random | N=6, Q=3, coords ~[-80..80]
+  expected_output: '24934
+
+    20137
+
+    11201'
+- id: test29
+  filename: test29.txt
+  description: Random | N=12, Q=1, coords ~[-80..80]
+  expected_output: '3262'
+- id: test30
+  filename: test30.txt
+  description: Random | N=20, Q=1, coords ~[-80..80]
+  expected_output: '12741'
